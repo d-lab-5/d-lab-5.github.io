@@ -20,6 +20,7 @@
       "owner": "DigitalHome-cloud",
       "about": "Homes and families on a cloud platform with edges in the house.",
       "products": [
+        { "slug": "platform", "repo": "DigitalHome-cloud/digitalhome-cloud-darkfactory" },
         { "slug": "mediathek", "repo": "d-lab-5/mediathek-digitalhome-shared" }
       ]
     },
